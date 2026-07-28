@@ -51,6 +51,11 @@
   },
   "packageManager": "pnpm@9.7.0",
   "pnpm": {
+    "overrides": {
+      "protobufjs": "7.6.5",
+      "tar": "7.5.21",
+      "vitest@1.6.0": "1.6.1"
+    },
     "patchedDependencies": {
       "@changesets/assemble-release-plan": "patches/@changesets__assemble-release-plan.patch"
     }
